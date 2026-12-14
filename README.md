@@ -1,0 +1,1 @@
+# lanticy.github.io
